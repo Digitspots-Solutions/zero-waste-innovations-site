@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zero Waste Innovations - Transforming Waste into Value, Building a Sustainable Nigeria</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #0a0300;
+            --accent-color: #ff901e;
+            --bg-color: #FAF0E8;
+            --text-color: #180A00;
+            --surface-color: #331601;
+            --secondary-accent: #6590a2;
+            --font-display: 'Russo One', sans-serif;
+            --font-body: 'Source Sans 3', sans-serif;
+            --border-radius: 0px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-display);
+            line-height: 1.2;
+            font-weight: 400;
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(24px);
+            }
+            to {
+                opacity: 1;
+                transform: none;
+            }
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        /* Navigation */
+        nav {
+            position: sticky;
+            top: 0;
+            background: rgba(250, 240, 232, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            box-shadow: 4px 4px 0 var(--primary-color);
+        }
+
+        nav .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.25rem 1.5rem;
+        }
+
+        .logo {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-color);
+            font-weight: 600;
+            transition: color 0.3s ease;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 0.5px;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-color);
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            gap: 4px;
+        }
+
+        .mobile-menu-btn span {
+            width: 25px;
+            height: 3px;
+            background: var(--text-color);
+            transition: all 0.3s ease;
+            transform-origin: center;
+        }
+
+        .mobile-menu-btn.active span:nth-child(1) {
+            transform: rotate(45deg) translate(6px, 6px);
+        }
+
+        .mobile-menu-btn.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .mobile-menu-btn.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(6px, -6px);
+        }
+
+        .mobile-menu {
+            position: fixed;
+            top: 70px;
+            right: -100%;
+            width: 300px;
+            height: calc(100vh - 70px);
+            background: var(--bg-color);
+            box-shadow: -4px 0 0 var(--primary-color);
+            transition: right 0.3s ease;
+            z-index: 999;
+            padding: 2rem;
+        }
+
+        .mobile-menu.active {
+            right: 0;
+        }
+
+        .mobile-menu ul {
+            list-style: none;
+        }
+
+        .mobile-menu ul li {
+            margin-bottom: 1.5rem;
+        }
+
+        .mobile-menu ul a {
+            text-decoration: none;
+            color: var(--text-color);
+            font-size: 1.1rem;
+            font-weight: 600;
+            transition: color 0.3s ease;
+            display: block;
+            padding: 0.5rem 0;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .mobile-menu ul a:hover {
+            color: var(--accent-color);
+        }
+
+        /* Hero Section */
+        #hero {
+            position: relative;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            overflow: hidden;
+            animation: fadeUp 0.6s ease forwards;
+        }
+
+        #hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: url('https://images.pexels.com/photos/35454187/pexels-photo-35454187.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940');
+            background-size: cover;
+            background-position: center;
+            z-index: -2;
+        }
+
+        #hero::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.55);
+            z-index: -1;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            padding: 2rem;
+            color: var(--bg-color);
+        }
+
+        .hero-content h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+            text-shadow: 3px 3px 0 var(--primary-color);
+        }
+
+        .hero-content p {
+            font-size: 1.25rem;
+            margin-bottom: 2rem;
+            font-weight: 300;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            background: var(--accent-color);
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+            box-shadow: 4px 4px 0 var(--primary-color);
+            border: 2px solid var(--primary-color);
+        }
+
+        .cta-button:hover {
+            transform: translate(2px, 2px);
+            box-shadow: 2px 2px 0 var(--primary-color);
+        }
+
+        /* Section Styles */
+        section {
+            padding: 80px 0;
+            animation: fadeUp 0.6s ease forwards;
+        }
+
+        section:nth-child(2) { animation-delay: 0.1s; }
+        section:nth-child(3) { animation-delay: 0.2s; }
+        section:nth-child(4) { animation-delay: 0.3s; }
+        section:nth-child(5) { animation-delay: 0.4s; }
+        section:nth-child(6) { animation-delay: 0.5s; }
+        section:nth-child(7) { animation-delay: 0.6s; }
+        section:nth-child(8) { animation-delay: 0.7s; }
+
+        .section-title {
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            text-align: center;
+            color: var(--primary-color);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* About Section */
+        #about {
+            background: var(--surface-color);
+            color: var(--bg-color);
+        }
+
+        #about .section-title {
+            color: var(--accent-color);
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .about-image {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            box-shadow: 6px 6px 0 var(--accent-color);
+        }
+
+        .about-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        /* Services Grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: var(--surface-color);
+            padding: 2rem;
+            color: var(--bg-color);
+            box-shadow: 5px 5px 0 var(--primary-color);
+            transition: all 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translate(-3px, -3px);
+            box-shadow: 8px 8px 0 var(--primary-color);
+        }
+
+        .service-card h3 {
+            color: var(--accent-color);
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        /* Why Choose Us Cards */
+        .why-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .why-card {
+            background: white;
+            padding: 2rem;
+            box-shadow: 4px 4px 0 var(--secondary-accent);
+        }
+
+        .why-card h3 {
+            color: var(--accent-color);
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        /* Process Section */
+        #process {
+            background: var(--surface-color);
+            color: var(--bg-color);
+        }
+
+        #process .section-title {
+            color: var(--accent-color);
+        }
+
+        .process-steps {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .process-step {
+            margin-bottom: 2.5rem;
+            padding-left: 2rem;
+            border-left: 4px solid var(--accent-color);
+        }
+
+        .process-step h3 {
+            color: var(--accent-color);
+            margin-bottom: 0.75rem;
+            font-size: 1.4rem;
+        }
+
+        .process-step p {
+            font-size: 1.05rem;
+            line-height: 1.7;
+        }
+
+        /* Impact Section */
+        #impact {
+            text-align: center;
+            background: white;
+        }
+
+        .impact-content {
+            max-width: 900px;
+            margin: 0 auto;
+            font-size: 1.15rem;
+            line-height: 1.8;
+        }
+
+        /* Testimonials */
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .testimonial-card {
+            background: white;
+            padding: 2rem;
+            border-left: 6px solid var(--accent-color);
+            box-shadow: 4px 4px 0 var(--primary-color);
+        }
+
+        .testimonial-card p {
+            font-style: italic;
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+            line-height: 1.7;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+
+        /* Contact Section */
+        #contact {
+            background: var(--surface-color);
+            color: var(--bg-color);
+        }
+
+        #contact .section-title {
+            color: var(--accent-color);
+        }
+
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .contact-info h3 {
+            color: var(--accent-color);
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .contact-info p {
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+            line-height: 1.7;
+        }
+
+        .contact-details {
+            margin: 2rem 0;
+        }
+
+        .contact-details p {
+            margin-bottom: 1rem;
+            font-size: 1.05rem;
+        }
+
+        .contact-details a {
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .contact-details a:hover {
+            text-decoration: underline;
+        }
+
+        .whatsapp-button {
+            display: inline-block;
+            padding: 1rem 2rem;
+            background: #25D366;
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 1rem;
+            box-shadow: 4px 4px 0 var(--primary-color);
+            transition: all 0.3s ease;
+        }
+
+        .whatsapp-button:hover {
+            transform: translate(2px, 2px);
+            box-shadow: 2px 2px 0 var(--primary-color);
+        }
+
+        .contact-image {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            box-shadow: 6px 6px 0 var(--accent-color);
+        }
+
+        /* WhatsApp Floating Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            text-decoration: none;
+            box-shadow: 4px 4px 0 var(--primary-color);
+            z-index: 999;
+            transition: all 0.3s ease;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary-color);
+            color: var(--bg-color);
+            text-align: center;
+            padding: 2rem;
+        }
+
+        footer p {
+            font-size: 0.95rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            section {
+                padding: 60px 0;
+            }
+
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .mobile-menu-btn {
+                display: flex;
+            }
+
+            section {
+                padding: 48px 0;
+            }
+
+            .hero-content h1 {
+                font-size: 2rem;
+            }
+
+            .hero-content p {
+                font-size: 1rem;
+            }
+
+            .section-title {
+                font-size: 1.75rem;
+            }
+
+            .about-content,
+            .contact-content {
+                grid-template-columns: 1fr;
+            }
+
+            .about-image,
+            .contact-image {
+                height: 300px;
+            }
+
+            .services-grid,
+            .why-cards,
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .whatsapp-float {
+                width: 50px;
+                height: 50px;
+                font-size: 1.5rem;
+                bottom: 20px;
+                right: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <a href="#hero" class="logo">Zero Waste Innovations</a>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#why-choose-us">Why Us</a></li>
+                <li><a href="#process">Process</a></li>
+                <li><a href="#impact">Impact</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <div class="mobile-menu">
+        <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#why-choose-us">Why Us</a></li>
+            <li><a href="#process">Process</a></li>
+            <li><a href="#impact">Impact</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <section id="hero">
+        <div class="hero-content">
+            <h1>Zero Waste Innovations</h1>
+            <p>Transforming Waste into Value, Building a Sustainable Nigeria</p>
+            <a href="#contact" class="cta-button">Get Started</a>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">About Us</h2>
+            <div class="about-content">
+                <img src="https://images.pexels.com/photos/37468272/pexels-photo-37468272.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Zero Waste Innovations Facility" class="about-image">
+                <div class="about-text">
+                    <p>Zero Waste Innovations is a pioneering Nigerian manufacturing company dedicated to revolutionizing how we handle industrial and commercial waste. Based in Ikorodu, Lagos, we specialize in converting waste materials into high-quality, reusable products through advanced recycling and processing technologies. Our mission is to eliminate waste from Nigeria's manufacturing sector while creating sustainable economic value. We partner with businesses across industries to implement circular economy solutions that reduce environmental impact, lower production costs, and contribute to Nigeria's green economy goals. Our state-of-the-art facility combines international best practices with local innovation to deliver world-class waste transformation services.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Industrial Waste Processing</h3>
+                    <p>Comprehensive collection, sorting, and transformation of manufacturing waste into reusable raw materials for various industries.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Plastic Recycling Solutions</h3>
+                    <p>Advanced processing of plastic waste into high-grade recycled pellets and products, reducing environmental pollution.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Metal Recovery & Recycling</h3>
+                    <p>Extraction and refinement of valuable metals from industrial scrap, electronic waste, and end-of-life products.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Organic Waste Conversion</h3>
+                    <p>Transformation of organic and agricultural waste into compost, biofuel, and other valuable products.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Consultancy Services</h3>
+                    <p>Expert guidance on implementing zero-waste manufacturing processes, waste audit services, and sustainability strategy development.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Custom Manufacturing</h3>
+                    <p>Production of eco-friendly products using recycled materials, tailored to client specifications and quality standards.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="why-choose-us">
+        <div class="container">
+            <h2 class="section-title">Why Choose Zero Waste Innovations</h2>
+            <div class="why-cards">
+                <div class="why-card">
+                    <h3>Proven Environmental Impact</h3>
+                    <p>We've diverted over 5,000 tonnes of waste from Nigerian landfills, contributing significantly to environmental conservation.</p>
+                </div>
+                <div class="why-card">
+                    <h3>Certified Quality Standards</h3>
+                    <p>Our processes meet international ISO standards and Nigerian environmental regulations, ensuring reliable and compliant service.</p>
+                </div>
+                <div class="why-card">
+                    <h3>Cost-Effective Solutions</h3>
+                    <p>Our waste transformation services help businesses reduce disposal costs while generating revenue from waste materials.</p>
+                </div>
+                <div class="why-card">
+                    <h3>Local Expertise</h3>
+                    <p>Deep understanding of Nigeria's manufacturing landscape, waste streams, and regulatory environment enables us to deliver practical solutions.</p>
+                </div>
+                <div class="why-card">
+                    <h3>End-to-End Service</h3>
+                    <p>From waste collection to final product delivery, we manage the entire recycling value chain with transparency and efficiency.</p>
+                </div>
+                <div class="why-card">
+                    <h3>Community Impact</h3>
+                    <p>We create employment opportunities and support local communities through skills training in sustainable manufacturing practices.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="process">
+        <div class="container">
+            <h2 class="section-title">Our Process</h2>
+            <div class="process-steps">
+                <div class="process-step">
+                    <h3>Step 1 - Consultation & Assessment</h3>
+                    <p>We visit your facility to assess waste streams, volume, and composition, then develop a customized waste management strategy.</p>
+                </div>
+                <div class="process-step">
+                    <h3>Step 2 - Collection & Sorting</h3>
+                    <p>Our trained team collects waste materials using specialized vehicles and equipment, then sorts them at our Ikorodu facility using advanced separation technology.</p>
+                </div>
+                <div class="process-step">
+                    <h3>Step 3 - Processing & Transformation</h3>
+                    <p>Waste materials undergo cleaning, shredding, melting, or other appropriate processes to create high-quality recycled raw materials.</p>
+                </div>
+                <div class="process-step">
+                    <h3>Step 4 - Quality Control</h3>
+                    <p>Every batch is tested to ensure it meets strict quality standards and specifications for its intended application.</p>
+                </div>
+                <div class="process-step">
+                    <h3>Step 5 - Distribution & Reporting</h3>
+                    <p>Finished recycled products are delivered to clients, and we provide detailed reports on environmental impact and waste diversion metrics.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="impact">
+        <div class="container">
+            <h2 class="section-title">Our Environmental Impact</h2>
+            <div class="impact-content">
+                <p>At Zero Waste Innovations, we measure success not just in profits, but in positive environmental outcomes. Since our establishment, we have processed thousands of tonnes of waste that would otherwise pollute Nigeria's environment. Our operations have prevented harmful chemicals from entering water sources, reduced greenhouse gas emissions from landfills, and conserved natural resources by providing recycled alternatives to virgin materials. We've partnered with over 50 Nigerian businesses to implement sustainable waste management practices, creating a ripple effect across industries. Every kilogram of waste we process represents cleaner air, safer communities, and a healthier future for Nigeria. We publish annual sustainability reports documenting our environmental impact, carbon footprint reduction, and contribution to Nigeria's climate action goals.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials">
+        <div class="container">
+            <h2 class="section-title">Client Testimonials</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p>"Zero Waste Innovations transformed our factory's waste problem into a revenue stream. Their team is professional, reliable, and truly committed to sustainability. They've helped us reduce disposal costs by 60% while meeting environmental compliance requirements."</p>
+                    <p class="testimonial-author">- Chioma Okafor, Operations Manager, Lagos Manufacturing Ltd.</p>
+                </div>
+                <div class="testimonial-card">
+                    <p>"Working with Zero Waste Innovations has been exceptional. They understand Nigerian business challenges and provide practical solutions. Their waste collection service is prompt, and the recycled materials they supply are of excellent quality."</p>
+                    <p class="testimonial-author">- Emeka Nwosu, CEO, Supreme Plastics Nigeria.</p>
+                </div>
+                <div class="testimonial-card">
+                    <p>"As a company committed to environmental responsibility, we needed a partner who shares our values. Zero Waste Innovations delivers on their promises. Their reporting is transparent, and the environmental impact of our partnership is measurable and significant."</p>
+                    <p class="testimonial-author">- Fatima Bello, Sustainability Director, Green Industries Nigeria.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Ready to transform your waste into value?</h3>
+                    <p>Partner with Zero Waste Innovations today and join Nigeria's sustainable manufacturing revolution. Our team is ready to assess your waste management needs and develop a customized solution that delivers environmental and economic benefits. Contact us for a free consultation and site assessment.</p>
+                    <div class="contact-details">
+                        <p><strong>Zero Waste Innovations</strong></p>
+                        <p>32 Unity Estate, Ikorodu, Lagos, Nigeria</p>
+                        <p>Phone: <a href="tel:08037631957">08037631957</a></p>
+                        <p>Email: <a href="mailto:info@zerowasteinnovations.ng">info@zerowasteinnovations.ng</a></p>
+                        <p><strong>Business Hours:</strong></p>
+                        <p>Monday - Friday: 8:00 AM - 5:00 PM<br>Saturday: 9:00 AM - 2:00 PM</p>
+                    </div>
+                    <a href="https://wa.me/2348037631957" class="whatsapp-button">WhatsApp Us</a>
+                    <p style="margin-top: 2rem;">Whether you're a small business or large manufacturer, we have scalable solutions to meet your needs. Let's build a cleaner, more sustainable Nigeria together.</p>
+                </div>
+                <img src="https://images.pexels.com/photos/19893586/pexels-photo-19893586.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940" alt="Zero Waste Innovations Office" class="contact-image">
+            </div>
+        </div>
+    </section>
+
+    <a href="https://wa.me/2348037631957" class="whatsapp-float" target="_blank">💬</a>
+
+    <footer>
+        <p>&copy; 2025 Zero Waste Innovations. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const mobileMenu = document.querySelector('.mobile-menu');
+
+        if (mobileMenuBtn && mobileMenu) {
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenuBtn.classList.toggle('active');
+                mobileMenu.classList.toggle('active');
+            });
+
+            // Close mobile menu when clicking a link
+            const mobileLinks = mobileMenu.querySelectorAll('a');
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenuBtn.classList.remove('active');
+                    mobileMenu.classList.remove('active');
+                });
+            });
+        }
+    </script>
+</body>
+</html>
