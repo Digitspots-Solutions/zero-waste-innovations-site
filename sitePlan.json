@@ -1,69 +1,48 @@
 {
-  "businessName": "Zero Waste Innovations",
-  "industry": "Manufacturing",
-  "tone": "professional and environmentally conscious",
-  "tagline": "Transforming Waste into Value, Building a Sustainable Nigeria",
+  "businessName": "Graceland Capital Limited",
+  "industry": "Financial Services & Investment",
+  "tone": "formal, authoritative, trustworthy",
+  "tagline": "Building Wealth, Securing Futures",
   "sections": [
     {
       "id": "hero",
-      "name": "Hero",
-      "copy": "Zero Waste Innovations: Leading Nigeria's Sustainable Manufacturing Revolution. We transform industrial waste into valuable resources, delivering innovative recycling solutions that protect our environment while creating economic opportunities. Certified manufacturer committed to zero-waste production processes across Nigeria.",
-      "imagePrompt": "Modern Nigerian manufacturing facility with solar panels on the roof, clean industrial equipment processing recycled materials, workers in safety gear operating sustainable machinery, bright natural lighting, green plants integrated into the facility, Lagos industrial area aesthetic, professional photography, vibrant and hopeful atmosphere",
+      "name": "Hero Section",
+      "copy": "Welcome to Graceland Capital Limited. Your trusted partner in investment banking and financial services across Nigeria. We combine deep market expertise with personalized wealth management strategies to help you achieve your financial goals. Let us guide your journey to financial prosperity.",
+      "imagePrompt": "Photorealistic aerial view of modern Lagos financial district skyline at golden hour, gleaming glass office towers reflecting sunset, busy professional atmosphere, Nigerian business hub, corporate excellence, sharp focus, professional photography",
       "layout": "centered"
     },
     {
       "id": "about",
       "name": "About Us",
-      "copy": "Zero Waste Innovations is a pioneering Nigerian manufacturing company dedicated to revolutionizing how we handle industrial and commercial waste. Based in Ikorodu, Lagos, we specialize in converting waste materials into high-quality, reusable products through advanced recycling and processing technologies. Our mission is to eliminate waste from Nigeria's manufacturing sector while creating sustainable economic value. We partner with businesses across industries to implement circular economy solutions that reduce environmental impact, lower production costs, and contribute to Nigeria's green economy goals. Our state-of-the-art facility combines international best practices with local innovation to deliver world-class waste transformation services.",
-      "imagePrompt": "Interior of a clean, well-organized Nigerian recycling facility showing sorted materials, modern processing equipment, Nigerian engineers and technicians working with recycled materials, infographics on walls showing waste reduction statistics, natural lighting through large windows, professional industrial setting with environmental certifications displayed",
+      "copy": "Graceland Capital Limited (also operating as Graceland Financial Holdings) is a premier investment banking firm based in Lagos, Nigeria. Led by seasoned investment banking professionals, we provide comprehensive financial services to individuals, corporations, and institutions across Nigeria.\n\nOur expertise spans portfolio management, investment advisory, corporate finance, asset management, and wealth planning. We understand the unique dynamics of the Nigerian financial landscape and leverage this knowledge to deliver superior returns and sustainable growth for our clients.\n\nAt Graceland Capital, we believe in building long-term relationships founded on trust, transparency, and exceptional results. Our client-first approach ensures that every investment decision aligns with your specific financial objectives and risk tolerance.",
+      "imagePrompt": "Photorealistic interior of upscale Nigerian financial services office, professional investment bankers in business attire reviewing documents at modern glass conference table, Lagos cityscape visible through floor-to-ceiling windows, warm professional lighting, corporate sophistication",
       "layout": "split"
     },
     {
       "id": "services",
       "name": "Our Services",
-      "copy": "Industrial Waste Processing: Comprehensive collection, sorting, and transformation of manufacturing waste into reusable raw materials for various industries.\n\nPlastic Recycling Solutions: Advanced processing of plastic waste into high-grade recycled pellets and products, reducing environmental pollution.\n\nMetal Recovery & Recycling: Extraction and refinement of valuable metals from industrial scrap, electronic waste, and end-of-life products.\n\nOrganic Waste Conversion: Transformation of organic and agricultural waste into compost, biofuel, and other valuable products.\n\nConsultancy Services: Expert guidance on implementing zero-waste manufacturing processes, waste audit services, and sustainability strategy development.\n\nCustom Manufacturing: Production of eco-friendly products using recycled materials, tailored to client specifications and quality standards.",
-      "imagePrompt": "Collage-style image showing different aspects of waste recycling: plastic bottles being processed, metal scraps being sorted, organic compost production, Nigerian workers in protective gear, recycling symbols, clean modern machinery, before-and-after waste transformation visuals, bright industrial setting with emphasis on cleanliness and organization",
+      "copy": "Investment Banking: Corporate finance advisory, mergers and acquisitions, capital raising, and strategic financial planning for businesses across Nigeria.\n\nWealth Management: Personalized investment strategies tailored to high-net-worth individuals, family offices, and institutional clients seeking sustainable wealth growth.\n\nPortfolio Management: Active management of diversified investment portfolios across equities, fixed income, real estate, and alternative assets in Nigerian and international markets.\n\nFinancial Advisory: Expert guidance on investment decisions, tax optimization, estate planning, and comprehensive financial structuring for individuals and corporations.\n\nAsset Management: Professional management of pooled investment funds with focus on capital preservation and long-term appreciation.\n\nCorporate Finance: Debt and equity financing solutions, financial restructuring, and strategic business valuations for Nigerian enterprises.",
+      "imagePrompt": "Photorealistic collage showing Nigerian financial services: stock market trading floor with electronic displays, professional handshake in modern office, diverse portfolio documents with naira symbols, investment charts and graphs, Lagos business environment, professional corporate photography",
       "layout": "grid"
     },
     {
       "id": "why-choose-us",
-      "name": "Why Choose Zero Waste Innovations",
-      "copy": "Proven Environmental Impact: We've diverted over 5,000 tonnes of waste from Nigerian landfills, contributing significantly to environmental conservation.\n\nCertified Quality Standards: Our processes meet international ISO standards and Nigerian environmental regulations, ensuring reliable and compliant service.\n\nCost-Effective Solutions: Our waste transformation services help businesses reduce disposal costs while generating revenue from waste materials.\n\nLocal Expertise: Deep understanding of Nigeria's manufacturing landscape, waste streams, and regulatory environment enables us to deliver practical solutions.\n\nEnd-to-End Service: From waste collection to final product delivery, we manage the entire recycling value chain with transparency and efficiency.\n\nCommunity Impact: We create employment opportunities and support local communities through skills training in sustainable manufacturing practices.",
-      "imagePrompt": "Split image showing Nigerian business owners shaking hands with Zero Waste Innovations team, certificates and awards on office wall, graph showing cost savings and environmental impact metrics, happy employees in clean factory environment, aerial view of organized waste processing facility in Ikorodu area, professional corporate photography style",
-      "layout": "cards"
-    },
-    {
-      "id": "process",
-      "name": "Our Process",
-      "copy": "Step 1 - Consultation & Assessment: We visit your facility to assess waste streams, volume, and composition, then develop a customized waste management strategy.\n\nStep 2 - Collection & Sorting: Our trained team collects waste materials using specialized vehicles and equipment, then sorts them at our Ikorodu facility using advanced separation technology.\n\nStep 3 - Processing & Transformation: Waste materials undergo cleaning, shredding, melting, or other appropriate processes to create high-quality recycled raw materials.\n\nStep 4 - Quality Control: Every batch is tested to ensure it meets strict quality standards and specifications for its intended application.\n\nStep 5 - Distribution & Reporting: Finished recycled products are delivered to clients, and we provide detailed reports on environmental impact and waste diversion metrics.",
-      "imagePrompt": "Infographic-style layout showing the five-step recycling process with Nigerian workers demonstrating each stage, modern facility equipment in action, waste materials transforming through different processing stages, quality control lab with testing equipment, delivery trucks, charts showing progress metrics, clean professional industrial photography",
-      "layout": "default"
-    },
-    {
-      "id": "impact",
-      "name": "Our Environmental Impact",
-      "copy": "At Zero Waste Innovations, we measure success not just in profits, but in positive environmental outcomes. Since our establishment, we have processed thousands of tonnes of waste that would otherwise pollute Nigeria's environment. Our operations have prevented harmful chemicals from entering water sources, reduced greenhouse gas emissions from landfills, and conserved natural resources by providing recycled alternatives to virgin materials. We've partnered with over 50 Nigerian businesses to implement sustainable waste management practices, creating a ripple effect across industries. Every kilogram of waste we process represents cleaner air, safer communities, and a healthier future for Nigeria. We publish annual sustainability reports documenting our environmental impact, carbon footprint reduction, and contribution to Nigeria's climate action goals.",
-      "imagePrompt": "Clean Nigerian landscape with green forests, clear rivers, and blue skies contrasted with industrial area showing organized recycling operations, infographic overlays showing statistics like tonnes of waste processed, CO2 emissions prevented, trees saved, Nigerian families enjoying clean environment, hopeful and inspiring atmosphere, professional environmental photography",
-      "layout": "centered"
-    },
-    {
-      "id": "testimonials",
-      "name": "Client Testimonials",
-      "copy": "\"Zero Waste Innovations transformed our factory's waste problem into a revenue stream. Their team is professional, reliable, and truly committed to sustainability. They've helped us reduce disposal costs by 60% while meeting environmental compliance requirements.\" - Chioma Okafor, Operations Manager, Lagos Manufacturing Ltd.\n\n\"Working with Zero Waste Innovations has been exceptional. They understand Nigerian business challenges and provide practical solutions. Their waste collection service is prompt, and the recycled materials they supply are of excellent quality.\" - Emeka Nwosu, CEO, Supreme Plastics Nigeria.\n\n\"As a company committed to environmental responsibility, we needed a partner who shares our values. Zero Waste Innovations delivers on their promises. Their reporting is transparent, and the environmental impact of our partnership is measurable and significant.\" - Fatima Bello, Sustainability Director, Green Industries Nigeria.",
-      "imagePrompt": "Professional portraits of satisfied Nigerian business clients in their factory or office settings, quotes displayed elegantly, handshake moments, tour of recycling facilities with clients, before-and-after photos of waste management improvements, corporate photography style with warm, trustworthy lighting",
+      "name": "Why Choose Graceland Capital",
+      "copy": "Proven Expertise: Led by experienced investment banking professionals with deep understanding of Nigerian and global financial markets.\n\nClient-Centric Approach: Your financial goals are our priority. We develop customized strategies that align with your unique objectives and circumstances.\n\nLocal Market Knowledge: Comprehensive understanding of Nigeria's economic landscape, regulatory environment, and investment opportunities.\n\nTransparent Operations: Clear communication, regular reporting, and complete transparency in all our client relationships.\n\nRisk Management: Sophisticated risk assessment and mitigation strategies to protect your capital while pursuing growth opportunities.\n\nComprehensive Solutions: Full spectrum of financial services under one roof, providing seamless integration of your wealth management needs.",
+      "imagePrompt": "Photorealistic image of confident Nigerian investment banker in sharp suit presenting financial growth chart to satisfied clients in premium Lagos office boardroom, success indicators visible on displays, professional trust and partnership atmosphere, natural lighting",
       "layout": "cards"
     },
     {
       "id": "contact",
       "name": "Contact Us",
-      "copy": "Ready to transform your waste into value? Partner with Zero Waste Innovations today and join Nigeria's sustainable manufacturing revolution. Our team is ready to assess your waste management needs and develop a customized solution that delivers environmental and economic benefits. Contact us for a free consultation and site assessment.\n\nZero Waste Innovations\n32 Unity Estate, Ikorodu, Lagos, Nigeria\n\nPhone: 08037631957\nWhatsApp: Click to chat with us instantly\n\nBusiness Hours: Monday - Friday: 8:00 AM - 5:00 PM, Saturday: 9:00 AM - 2:00 PM\n\nWhether you're a small business or large manufacturer, we have scalable solutions to meet your needs. Let's build a cleaner, more sustainable Nigeria together.",
-      "imagePrompt": "Modern Nigerian office reception area with Zero Waste Innovations branding, friendly receptionist at clean desk, map of Ikorodu area showing location, phone and contact icons, WhatsApp logo prominently displayed, natural lighting, professional plants and decor, welcoming atmosphere, corporate photography style",
-      "layout": "split"
+      "copy": "Ready to take control of your financial future? Connect with Graceland Capital Limited today.\n\nSchedule a confidential consultation with our investment banking team to discuss your financial objectives and discover how we can help you build lasting wealth.\n\nWhether you're an individual investor, business owner, or institutional client, we're here to provide expert guidance tailored to your needs.\n\nVisit our office in Ikorodu or reach out via phone, email, or WhatsApp. Let's start your journey to financial success.",
+      "imagePrompt": "Photorealistic exterior view of modern Nigerian financial services office building at 32 Unity Estate Ikorodu, professional landscaping, clear signage, welcoming entrance, blue sky, contemporary architecture, daytime professional photography",
+      "layout": "default"
     }
   ],
   "contact": {
-    "phone": "08037631957",
-    "email": "info@zerowasteinnovations.ng",
+    "phone": "+234 803 763 1957",
+    "email": "info@gracelandng.org",
     "address": "32 Unity Estate, Ikorodu, Lagos, Nigeria",
     "whatsapp": "https://wa.me/2348037631957"
   }
